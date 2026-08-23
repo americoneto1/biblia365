@@ -1883,7 +1883,7 @@ export const plano = [
     "Mês": "Agosto",
     "dia do mês": "dia 24",
     "Antigo Testamento": "Jó 12.1-15.35",
-    "Novo Testamento": "1Co 15.29-5",
+    "Novo Testamento": "1Co 15.29-58",
     "Salmos": "Sl 39.1-13",
     "Provérbios": "Pv 21.30-31"
   },
