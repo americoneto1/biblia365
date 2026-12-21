@@ -2828,7 +2828,7 @@ export const plano = [
     "dia do mês": "dia 20",
     "Antigo Testamento": "Ag 1.1-2.23",
     "Novo Testamento": "Ap 11.1-19",
-    "Salmos": "Sl 139.1-2",
+    "Salmos": "Sl 139.1-24",
     "Provérbios": "Pv 30.15-16"
   },
   {
